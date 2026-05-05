@@ -1,0 +1,55 @@
+:root {
+    --bg-dark: #050d05;
+    --bg-card: #0a160a;
+    --neon-green: #97ce4c;
+    --border-color: #1a3a1a;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--neon-green);
+    font-family: 'Fredoka One', cursive;
+    margin: 0; padding: 20px;
+}
+
+.main-header { display: flex; justify-content: space-between; align-items: center; max-width: 1100px; margin: 0 auto 20px; }
+.portal-img { width: 50px; }
+
+.search-container {
+    background: transparent; border: 2px solid #1a75ff; 
+    border-radius: 12px; padding: 12px; display: flex; align-items: center; margin-bottom: 25px;
+}
+.search-container input {
+    background: transparent; border: none; color: var(--neon-green);
+    font-size: 1.4rem; width: 100%; outline: none; margin-left: 10px;
+}
+
+.filter-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.filter-card {
+    background: var(--bg-card); padding: 15px; border-radius: 12px;
+    display: flex; align-items: center; gap: 12px; cursor: pointer;
+    transition: 0.2s; border: 2px solid transparent;
+}
+
+.filter-card.active { background: #1a2e1a; border-color: var(--neon-green); }
+
+.results-area {
+    border: 2px solid var(--border-color); border-radius: 15px;
+    min-height: 400px; display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px; padding: 20px;
+}
+
+/* Character Card Style */
+.char-card {
+    background: #0d1f0d; border-radius: 10px; overflow: hidden;
+    border: 1px solid var(--border-color); text-align: center;
+}
+.char-card img { width: 100%; display: block; }
+.char-card h3 { padding: 10px; font-size: 0.9rem; margin: 0; color: white; }

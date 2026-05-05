@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty API - Multiverse</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo-container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Rick_and_Morty.svg" alt="Portal" class="portal-img">
+            <div class="title-text">
+                <h1>Rick and morty API</h1>
+                <p>MULTIVERSE DATABASE</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="search-container">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="searchInput" placeholder="Search across dimensions...">
+        </div>
+
+        <section class="filters-section">
+            <div class="filter-grid" id="filterGrid">
+                <div class="filter-card active" data-type="all">
+                    <span class="icon">👥</span>
+                    <div class="card-text"><span>All</span><strong>Characters</strong></div>
+                </div>
+                
+                <div class="filter-card" data-type="species" data-value="Alien">
+                    <span class="icon">🛸</span><strong>Alien</strong>
+                </div>
+                <div class="filter-card" data-type="species" data-value="Human">
+                    <span class="icon">👤</span><strong>Human</strong>
+                </div>
+                <div class="filter-card" data-type="species" data-value="Robot">
+                    <span class="icon">🤖</span><strong>Robot</strong>
+                </div>
+                <div class="filter-card" data-type="species" data-value="unknown">
+                    <span class="icon">❓</span><strong>Unknown</strong>
+                </div>
+
+                <div class="filter-card" data-type="status" data-value="alive">
+                    <span class="icon">❤️</span><strong>Alive</strong>
+                </div>
+                <div class="filter-card" data-type="status" data-value="dead">
+                    <span class="icon">💀</span><strong>Dead</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="results-area" id="resultsArea"></section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
